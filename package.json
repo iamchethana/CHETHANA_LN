@@ -1,0 +1,17 @@
+{
+  "name": "chethana-portfolio",
+  "version": "1.0.0",
+  "description": "Chethana's Portfolio Website",
+  "main": "index.html",
+  "scripts": {
+    "start": "echo 'Static site - open index.html in browser'"
+  },
+  "keywords": [
+    "portfolio",
+    "web",
+    "developer",
+    "frontend"
+  ],
+  "author": "Chethana",
+  "license": "MIT"
+}
